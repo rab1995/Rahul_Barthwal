@@ -1275,6 +1275,19 @@ body.theme-dark .cg-edge.on{ stroke: color-mix(in srgb, var(--accent) 55%, white
 .cg-list ul li{ padding: 2px 0; font-size: 15px; }
 .cg-list-inst{ color: var(--muted); font-size: 13px; }
 
+.legal-notice {
+  margin-bottom: 24px;
+  text-align: left;
+}
+.legal-notice h2 {
+  margin: 12px 0 6px;
+  text-align: left;
+}
+.legal-notice p {
+  margin: 0 0 6px;
+  text-align: left;
+}
+
 .cg-wrap.is-compact .cg-stage,
 .cg-wrap.is-compact .cg-legend{ display: none; }
 .cg-wrap.is-compact .cg-list{ display: block; }
