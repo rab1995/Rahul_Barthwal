@@ -1166,6 +1166,7 @@ body.theme-dark .collab-cta .btn-soft i{ color: inherit; }
   background: color-mix(in srgb, var(--c) 16%, transparent);
 }
 .cg-count{ color: var(--muted); font-size: 12px; }
+.cg-flag{ font-size: 16px; line-height: 1; flex: 0 0 auto; }
 .cg-dot{
   display: inline-block;
   width: 10px;
@@ -1271,7 +1272,7 @@ body.theme-dark .cg-edge.on{ stroke: color-mix(in srgb, var(--accent) 55%, white
   margin-bottom: 4px;
   color: var(--text);
 }
-.cg-list ul{ list-style: none; margin: 0; padding: 0 0 0 18px; }
+.cg-list ul{ list-style: none; margin: 0; padding: 0 0 0 24px; }
 .cg-list ul li{ padding: 2px 0; font-size: 15px; }
 .cg-list-inst{ color: var(--muted); font-size: 13px; }
 

@@ -121,6 +121,9 @@
   ];
 
   const COUNTRY_ORDER = ["Germany", "India", "China", "Italy", "France", ""];   // "" = Country not set
+  const COUNTRY_FLAG = {
+    "Germany": "🇩🇪", "India": "🇮🇳", "China": "🇨🇳", "Italy": "🇮🇹", "France": "🇫🇷", "": "🌐"
+  };
   const COUNTRY_COLOR = {
     "Germany": "#4f7cac", "India": "#d08a2e", "China": "#2f9e8f", "Italy": "#7b6bb0", "": "#8a9099"
   };
@@ -176,7 +179,7 @@
       b.className = "cg-chip";
       b.style.setProperty("--c", ccolor(c));
       b.setAttribute("aria-pressed", "false");
-      b.innerHTML = `<span class="cg-dot"></span>${cname(c)} <span class="cg-count">${n}</span>`;
+      b.innerHTML = `<span class="cg-flag" aria-hidden="true">${COUNTRY_FLAG[c] || "🌐"}</span><span>${cname(c)}</span> <span class="cg-count">${n}</span>`;
       b.addEventListener("click", () => {
         activeCountry = activeCountry === c ? null : c;
         chips.forEach(x => x.btn.setAttribute("aria-pressed", String(x.c === activeCountry)));
@@ -195,7 +198,7 @@
       if (!group.length) return;
       const li = document.createElement("li");
       li.style.setProperty("--c", ccolor(c));
-      li.innerHTML = `<div class="cg-list-head"><span class="cg-dot"></span>${cname(c)}</div>`;
+      li.innerHTML = `<div class="cg-list-head"><span class="cg-flag" aria-hidden="true">${COUNTRY_FLAG[c] || "🌐"}</span>${cname(c)}</div>`;
       const ul = document.createElement("ul");
       group.forEach(p => {
         const item = document.createElement("li");
